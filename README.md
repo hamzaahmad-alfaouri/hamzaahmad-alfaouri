@@ -6,7 +6,7 @@ I'm a software engineer based in Jordan with experience in software development,
 
 ## Selected Projects
 
-- **Yalla Mobility** — A functional smart transportation prototype with real-time GPS tracking, driver and passenger applications, and an administrative dashboard. Built with Flutter and Firebase.
+- **[Yalla Mobility](https://github.com/hamzaahmad-alfaouri/yalla-mobility)** — A functional smart transportation prototype with real-time GPS tracking, driver and passenger applications, and an administrative dashboard. Built with Flutter and Firebase.
 - **AMESystem** — An AI-powered ERP platform in development, integrating business workflows and AI agents.
 - **Menuverse** — A digital menu management platform using QR codes and NFC technology.
 - **Fake News Detection** — An AI-based web application developed as my graduation project.
